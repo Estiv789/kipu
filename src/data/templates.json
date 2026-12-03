@@ -1,0 +1,5 @@
+[
+  {"id":"commerce","name":"Comercio / Tienda","icon":"shop","description":"Ventas, productos y fiados","categories":["Ventas","Mercadería","Fiados","Gastos operativos"],"income":"Ventas","expense":"Gastos operativos","pending":"Fiados"},
+  {"id":"service","name":"Servicio Técnico / Obra","icon":"tool","description":"Materiales, adelantos y jornales","categories":["Adelantos","Materiales","Jornales","Movilidad"],"income":"Adelantos","expense":"Materiales","pending":"Adelantos"},
+  {"id":"group","name":"Actividad Grupal","icon":"users","description":"Cuotas, compras y eventos","categories":["Cuotas","Compras","Alquileres","Pendientes"],"income":"Cuotas","expense":"Compras","pending":"Pendientes"}
+]

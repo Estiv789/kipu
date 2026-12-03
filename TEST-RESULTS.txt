@@ -1,0 +1,134 @@
+
+> kipu-release1@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: HU-01: tres plantillas y categorías exactas
+ok 1 - HU-01: tres plantillas y categorías exactas
+  ---
+  duration_ms: 2.443674
+  type: 'test'
+  ...
+# Subtest: HU-02: compra cemento
+ok 2 - HU-02: compra cemento
+  ---
+  duration_ms: 1.602526
+  type: 'test'
+  ...
+# Subtest: HU-02: cables y cinta
+ok 3 - HU-02: cables y cinta
+  ---
+  duration_ms: 0.433874
+  type: 'test'
+  ...
+# Subtest: HU-02: venta con signo
+ok 4 - HU-02: venta con signo
+  ---
+  duration_ms: 0.181944
+  type: 'test'
+  ...
+# Subtest: Reconoce ingresos por palabras
+ok 5 - Reconoce ingresos por palabras
+  ---
+  duration_ms: 0.270417
+  type: 'test'
+  ...
+# Subtest: Signo explícito y monto al final
+ok 6 - Signo explícito y monto al final
+  ---
+  duration_ms: 0.41088
+  type: 'test'
+  ...
+# Subtest: Montos en palabras del dictado
+ok 7 - Montos en palabras del dictado
+  ---
+  duration_ms: 11.511026
+  type: 'test'
+  ...
+# Subtest: Categorías dinámicas
+ok 8 - Categorías dinámicas
+  ---
+  duration_ms: 0.554726
+  type: 'test'
+  ...
+# Subtest: Fiados y deudas no modifican caja hasta cobrarse o pagarse
+ok 9 - Fiados y deudas no modifican caja hasta cobrarse o pagarse
+  ---
+  duration_ms: 0.528337
+  type: 'test'
+  ...
+# Subtest: HU-03: 750 + 100 = 850, saldo 150 y alerta
+ok 10 - HU-03: 750 + 100 = 850, saldo 150 y alerta
+  ---
+  duration_ms: 0.362486
+  type: 'test'
+  ...
+# Subtest: Umbrales exactos y exceso
+ok 11 - Umbrales exactos y exceso
+  ---
+  duration_ms: 0.25201
+  type: 'test'
+  ...
+# Subtest: Presupuesto fijo e ingresos cobrados
+ok 12 - Presupuesto fijo e ingresos cobrados
+  ---
+  duration_ms: 0.154473
+  type: 'test'
+  ...
+# Subtest: Inicio en cero
+ok 13 - Inicio en cero
+  ---
+  duration_ms: 0.11223
+  type: 'test'
+  ...
+# Subtest: Precisión de céntimos y formatos
+ok 14 - Precisión de céntimos y formatos
+  ---
+  duration_ms: 0.141353
+  type: 'test'
+  ...
+# Subtest: Entradas inválidas
+ok 15 - Entradas inválidas
+  ---
+  duration_ms: 0.355977
+  type: 'test'
+  ...
+# Subtest: Edición y eliminación recalculan sin acumulación
+ok 16 - Edición y eliminación recalculan sin acumulación
+  ---
+  duration_ms: 0.10578
+  type: 'test'
+  ...
+# Subtest: Persistencia, aislamiento y fallo de datos dañados
+ok 17 - Persistencia, aislamiento y fallo de datos dañados
+  ---
+  duration_ms: 0.687026
+  type: 'test'
+  ...
+# Subtest: Monto con moneda explícita y números de cantidad
+ok 18 - Monto con moneda explícita y números de cantidad
+  ---
+  duration_ms: 0.197848
+  type: 'test'
+  ...
+# Subtest: PWA: manifest e iconos PNG con dimensiones correctas
+ok 19 - PWA: manifest e iconos PNG con dimensiones correctas
+  ---
+  duration_ms: 1.579742
+  type: 'test'
+  ...
+# Subtest: PWA: precache, activación y respuesta offline simulada
+ok 20 - PWA: precache, activación y respuesta offline simulada
+  ---
+  duration_ms: 5.116204
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 124.235683

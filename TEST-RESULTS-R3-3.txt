@@ -1,0 +1,586 @@
+TAP version 13
+# Subtest: OCR integral: Yape extrae importe, destino, fecha, hora y operación
+ok 1 - OCR integral: Yape extrae importe, destino, fecha, hora y operación
+  ---
+  duration_ms: 6.602345
+  type: 'test'
+  ...
+# Subtest: OCR integral: Plin recibido
+ok 2 - OCR integral: Plin recibido
+  ---
+  duration_ms: 1.007854
+  type: 'test'
+  ...
+# Subtest: OCR integral: transferencia bancaria con importe, origen, destino e ISO
+ok 3 - OCR integral: transferencia bancaria con importe, origen, destino e ISO
+  ---
+  duration_ms: 0.65312
+  type: 'test'
+  ...
+# Subtest: OCR integral: boleta conserva RUC, serie y texto
+ok 4 - OCR integral: boleta conserva RUC, serie y texto
+  ---
+  duration_ms: 1.05868
+  type: 'test'
+  ...
+# Subtest: Revisión: lectura consistente sin alertas
+ok 5 - Revisión: lectura consistente sin alertas
+  ---
+  duration_ms: 1.283568
+  type: 'test'
+  ...
+# Subtest: Revisión: bloquea pendiente y fallido
+ok 6 - Revisión: bloquea pendiente y fallido
+  ---
+  duration_ms: 0.813922
+  type: 'test'
+  ...
+# Subtest: Revisión: bloquea imagen idéntica
+ok 7 - Revisión: bloquea imagen idéntica
+  ---
+  duration_ms: 0.421964
+  type: 'test'
+  ...
+# Subtest: Revisión: bloquea referencia repetida del mismo proveedor
+ok 8 - Revisión: bloquea referencia repetida del mismo proveedor
+  ---
+  duration_ms: 0.336135
+  type: 'test'
+  ...
+# Subtest: Revisión: detecta referencia en movimientos sincronizados
+ok 9 - Revisión: detecta referencia en movimientos sincronizados
+  ---
+  duration_ms: 0.523386
+  type: 'test'
+  ...
+# Subtest: Revisión: alerta lectura incierta y monto cambiado
+ok 10 - Revisión: alerta lectura incierta y monto cambiado
+  ---
+  duration_ms: 0.614764
+  type: 'test'
+  ...
+# Subtest: Revisión: bloquea fecha futura y moneda extranjera
+ok 11 - Revisión: bloquea fecha futura y moneda extranjera
+  ---
+  duration_ms: 0.338499
+  type: 'test'
+  ...
+# Subtest: Revisión: no supone tipo de movimiento cuando se desconoce
+ok 12 - Revisión: no supone tipo de movimiento cuando se desconoce
+  ---
+  duration_ms: 0.511609
+  type: 'test'
+  ...
+# Subtest: Revisión: huella SHA-256 estable y distingue imágenes
+ok 13 - Revisión: huella SHA-256 estable y distingue imágenes
+  ---
+  duration_ms: 12.753204
+  type: 'test'
+  ...
+# Subtest: Estadísticas: solo efectivo del periodo, pendientes y saldo global separados
+ok 14 - Estadísticas: solo efectivo del periodo, pendientes y saldo global separados
+  ---
+  duration_ms: 7.11126
+  type: 'test'
+  ...
+# Subtest: Estadísticas: cero movimientos no inventa datos
+ok 15 - Estadísticas: cero movimientos no inventa datos
+  ---
+  duration_ms: 0.402995
+  type: 'test'
+  ...
+# Subtest: HU-01: tres plantillas y categorías exactas
+ok 16 - HU-01: tres plantillas y categorías exactas
+  ---
+  duration_ms: 2.31031
+  type: 'test'
+  ...
+# Subtest: HU-02: compra cemento
+ok 17 - HU-02: compra cemento
+  ---
+  duration_ms: 1.748496
+  type: 'test'
+  ...
+# Subtest: HU-02: cables y cinta
+ok 18 - HU-02: cables y cinta
+  ---
+  duration_ms: 0.568423
+  type: 'test'
+  ...
+# Subtest: HU-02: venta con signo
+ok 19 - HU-02: venta con signo
+  ---
+  duration_ms: 0.238388
+  type: 'test'
+  ...
+# Subtest: Reconoce ingresos por palabras
+ok 20 - Reconoce ingresos por palabras
+  ---
+  duration_ms: 0.336415
+  type: 'test'
+  ...
+# Subtest: Signo explícito y monto al final
+ok 21 - Signo explícito y monto al final
+  ---
+  duration_ms: 0.627052
+  type: 'test'
+  ...
+# Subtest: Montos en palabras del dictado
+ok 22 - Montos en palabras del dictado
+  ---
+  duration_ms: 20.772809
+  type: 'test'
+  ...
+# Subtest: Categorías dinámicas
+ok 23 - Categorías dinámicas
+  ---
+  duration_ms: 1.229897
+  type: 'test'
+  ...
+# Subtest: Fiados y deudas no modifican caja hasta cobrarse o pagarse
+ok 24 - Fiados y deudas no modifican caja hasta cobrarse o pagarse
+  ---
+  duration_ms: 0.658099
+  type: 'test'
+  ...
+# Subtest: HU-03: 750 + 100 = 850, saldo 150 y alerta
+ok 25 - HU-03: 750 + 100 = 850, saldo 150 y alerta
+  ---
+  duration_ms: 0.525289
+  type: 'test'
+  ...
+# Subtest: Umbrales exactos y exceso
+ok 26 - Umbrales exactos y exceso
+  ---
+  duration_ms: 0.32004
+  type: 'test'
+  ...
+# Subtest: Presupuesto fijo e ingresos cobrados
+ok 27 - Presupuesto fijo e ingresos cobrados
+  ---
+  duration_ms: 0.191868
+  type: 'test'
+  ...
+# Subtest: Inicio en cero
+ok 28 - Inicio en cero
+  ---
+  duration_ms: 0.149865
+  type: 'test'
+  ...
+# Subtest: Precisión de céntimos y formatos
+ok 29 - Precisión de céntimos y formatos
+  ---
+  duration_ms: 0.194222
+  type: 'test'
+  ...
+# Subtest: Entradas inválidas
+ok 30 - Entradas inválidas
+  ---
+  duration_ms: 0.473821
+  type: 'test'
+  ...
+# Subtest: Edición y eliminación recalculan sin acumulación
+ok 31 - Edición y eliminación recalculan sin acumulación
+  ---
+  duration_ms: 0.220841
+  type: 'test'
+  ...
+# Subtest: Persistencia, aislamiento y fallo de datos dañados
+ok 32 - Persistencia, aislamiento y fallo de datos dañados
+  ---
+  duration_ms: 0.887122
+  type: 'test'
+  ...
+# Subtest: Monto con moneda explícita y números de cantidad
+ok 33 - Monto con moneda explícita y números de cantidad
+  ---
+  duration_ms: 0.277567
+  type: 'test'
+  ...
+# Subtest: multi-ítem: tres gastos y categorías diferentes
+ok 34 - multi-ítem: tres gastos y categorías diferentes
+  ---
+  duration_ms: 5.216365
+  type: 'test'
+  ...
+# Subtest: multi-ítem: signos independientes
+ok 35 - multi-ítem: signos independientes
+  ---
+  duration_ms: 0.65945
+  type: 'test'
+  ...
+# Subtest: multi-ítem: dictado en palabras y conjunción dentro del número
+ok 36 - multi-ítem: dictado en palabras y conjunción dentro del número
+  ---
+  duration_ms: 2.874437
+  type: 'test'
+  ...
+# Subtest: multi-ítem: decimal con coma y miles no son separadores
+ok 37 - multi-ítem: decimal con coma y miles no son separadores
+  ---
+  duration_ms: 0.384928
+  type: 'test'
+  ...
+# Subtest: multi-ítem: coma sin espacio
+ok 38 - multi-ítem: coma sin espacio
+  ---
+  duration_ms: 0.165338
+  type: 'test'
+  ...
+# Subtest: multi-ítem: descripción compuesta permanece unida
+ok 39 - multi-ítem: descripción compuesta permanece unida
+  ---
+  duration_ms: 0.111277
+  type: 'test'
+  ...
+# Subtest: multi-ítem: entrada incompleta se rechaza
+ok 40 - multi-ítem: entrada incompleta se rechaza
+  ---
+  duration_ms: 0.397297
+  type: 'test'
+  ...
+# Subtest: multi-ítem: cuota se verifica para lote completo
+ok 41 - multi-ítem: cuota se verifica para lote completo
+  ---
+  duration_ms: 8.542741
+  type: 'test'
+  ...
+# Subtest: cierre: comparación con ayer y excluye pendientes
+ok 42 - cierre: comparación con ayer y excluye pendientes
+  ---
+  duration_ms: 2.313885
+  type: 'test'
+  ...
+# Subtest: cierre: no fabrica porcentaje con ayer cero o negativo
+ok 43 - cierre: no fabrica porcentaje con ayer cero o negativo
+  ---
+  duration_ms: 0.787693
+  type: 'test'
+  ...
+# Subtest: cobro: se refleja en fecha de cobro sin modificar la fecha de alta
+ok 44 - cobro: se refleja en fecha de cobro sin modificar la fecha de alta
+  ---
+  duration_ms: 0.988394
+  type: 'test'
+  ...
+# Subtest: cotización: presupuesto no aumenta caja
+ok 45 - cotización: presupuesto no aumenta caja
+  ---
+  duration_ms: 0.273511
+  type: 'test'
+  ...
+# Subtest: proyección: gasto promedio y autonomía
+ok 46 - proyección: gasto promedio y autonomía
+  ---
+  duration_ms: 0.771348
+  type: 'test'
+  ...
+# Subtest: proyección: sin gasto no inventa días
+ok 47 - proyección: sin gasto no inventa días
+  ---
+  duration_ms: 0.209053
+  type: 'test'
+  ...
+# Subtest: cobranza: ordena deudas y no incluye pagadas
+ok 48 - cobranza: ordena deudas y no incluye pagadas
+  ---
+  duration_ms: 0.478629
+  type: 'test'
+  ...
+# Subtest: cotizador: calcula cantidades y rechaza ítems inválidos
+ok 49 - cotizador: calcula cantidades y rechaza ítems inválidos
+  ---
+  duration_ms: 1.059641
+  type: 'test'
+  ...
+# Subtest: CSV ejecutivo: escapa fórmulas y usa importes numéricos
+ok 50 - CSV ejecutivo: escapa fórmulas y usa importes numéricos
+  ---
+  duration_ms: 0.412405
+  type: 'test'
+  ...
+# Subtest: WhatsApp: codifica texto y no expone la clave de sesión
+ok 51 - WhatsApp: codifica texto y no expone la clave de sesión
+  ---
+  duration_ms: 2.563905
+  type: 'test'
+  ...
+# Subtest: SQL: filtros en servidor, imagen solo por token y tabla sin acceso directo
+ok 52 - SQL: filtros en servidor, imagen solo por token y tabla sin acceso directo
+  ---
+  duration_ms: 0.526025
+  type: 'test'
+  ...
+# Subtest: identidad: favicon y marca son el mismo SVG con trazos abiertos
+ok 53 - identidad: favicon y marca son el mismo SVG con trazos abiertos
+  ---
+  duration_ms: 0.220351
+  type: 'test'
+  ...
+# Subtest: Plus: fecha Perú antes de medianoche
+ok 54 - Plus: fecha Perú antes de medianoche
+  ---
+  duration_ms: 6.7517
+  type: 'test'
+  ...
+# Subtest: Plus: semana empieza el lunes, incluso el domingo
+ok 55 - Plus: semana empieza el lunes, incluso el domingo
+  ---
+  duration_ms: 0.431498
+  type: 'test'
+  ...
+# Subtest: Plus: mes y todos
+ok 56 - Plus: mes y todos
+  ---
+  duration_ms: 0.481233
+  type: 'test'
+  ...
+# Subtest: Plus: consolidado separa caja y flujo neto de pendientes
+ok 57 - Plus: consolidado separa caja y flujo neto de pendientes
+  ---
+  duration_ms: 0.316505
+  type: 'test'
+  ...
+# Subtest: Plus: tope semanal excluye gastos de la semana anterior y pendientes
+ok 58 - Plus: tope semanal excluye gastos de la semana anterior y pendientes
+  ---
+  duration_ms: 1.477259
+  type: 'test'
+  ...
+# Subtest: Plus: meta de ahorro conserva saldo de apertura
+ok 59 - Plus: meta de ahorro conserva saldo de apertura
+  ---
+  duration_ms: 1.109266
+  type: 'test'
+  ...
+# Subtest: Plus: vencimiento semanal cruza año
+ok 60 - Plus: vencimiento semanal cruza año
+  ---
+  duration_ms: 0.286741
+  type: 'test'
+  ...
+# Subtest: Plus: vencimiento mensual respeta fin de mes y ancla
+ok 61 - Plus: vencimiento mensual respeta fin de mes y ancla
+  ---
+  duration_ms: 0.176375
+  type: 'test'
+  ...
+# Subtest: Plus: aviso previo y pago vencido
+ok 62 - Plus: aviso previo y pago vencido
+  ---
+  duration_ms: 0.750187
+  type: 'test'
+  ...
+# Subtest: Plus: recordatorio de fiado contiene monto exacto
+ok 63 - Plus: recordatorio de fiado contiene monto exacto
+  ---
+  duration_ms: 0.667843
+  type: 'test'
+  ...
+# Subtest: Plus: CSV neutraliza fórmulas y escapa comillas
+ok 64 - Plus: CSV neutraliza fórmulas y escapa comillas
+  ---
+  duration_ms: 0.304027
+  type: 'test'
+  ...
+# Subtest: Plus: CSV exporta solo periodo elegido y mantiene céntimos
+ok 65 - Plus: CSV exporta solo periodo elegido y mantiene céntimos
+  ---
+  duration_ms: 1.39801
+  type: 'test'
+  ...
+# Subtest: Plus: accesos rápidos corresponden a rubros y fiado no aumenta caja
+ok 66 - Plus: accesos rápidos corresponden a rubros y fiado no aumenta caja
+  ---
+  duration_ms: 0.188663
+  type: 'test'
+  ...
+# Subtest: Plus: SQL oculta importes y descripciones antes de devolver JSON
+ok 67 - Plus: SQL oculta importes y descripciones antes de devolver JSON
+  ---
+  duration_ms: 0.404237
+  type: 'test'
+  ...
+# Subtest: PWA: manifest e iconos PNG con dimensiones correctas
+ok 68 - PWA: manifest e iconos PNG con dimensiones correctas
+  ---
+  duration_ms: 1.439161
+  type: 'test'
+  ...
+# Subtest: PWA: precache, activación y respuesta offline simulada
+ok 69 - PWA: precache, activación y respuesta offline simulada
+  ---
+  duration_ms: 2.850111
+  type: 'test'
+  ...
+# Subtest: HU-05: migración local preserva saldo, identificadores y activo
+ok 70 - HU-05: migración local preserva saldo, identificadores y activo
+  ---
+  duration_ms: 1.880915
+  type: 'test'
+  ...
+# Subtest: HU-05: creación sin red produce una operación por registro
+ok 71 - HU-05: creación sin red produce una operación por registro
+  ---
+  duration_ms: 0.29974
+  type: 'test'
+  ...
+# Subtest: HU-05: confirmar sincronización no duplica movimientos
+ok 72 - HU-05: confirmar sincronización no duplica movimientos
+  ---
+  duration_ms: 0.270406
+  type: 'test'
+  ...
+# Subtest: HU-05: una edición durante una subida sigue en cola
+ok 73 - HU-05: una edición durante una subida sigue en cola
+  ---
+  duration_ms: 0.370857
+  type: 'test'
+  ...
+# Subtest: HU-05: eliminación genera tombstone, no reaparece por descarga
+ok 74 - HU-05: eliminación genera tombstone, no reaparece por descarga
+  ---
+  duration_ms: 0.194913
+  type: 'test'
+  ...
+# Subtest: HU-05: conflicto conserva cambios hasta elección explícita
+ok 75 - HU-05: conflicto conserva cambios hasta elección explícita
+  ---
+  duration_ms: 0.189475
+  type: 'test'
+  ...
+# Subtest: HU-05: reintento idempotente admite formato de fecha y bigint de PostgreSQL
+ok 76 - HU-05: reintento idempotente admite formato de fecha y bigint de PostgreSQL
+  ---
+  duration_ms: 0.269094
+  type: 'test'
+  ...
+# Subtest: HU-05: seleccionar espacio no crea otra operación
+ok 77 - HU-05: seleccionar espacio no crea otra operación
+  ---
+  duration_ms: 0.218528
+  type: 'test'
+  ...
+# Subtest: HU-04: resumen textual incluye saldo e importes pagados
+ok 78 - HU-04: resumen textual incluye saldo e importes pagados
+  ---
+  duration_ms: 0.554503
+  type: 'test'
+  ...
+# Subtest: HU-06: monto, fecha, destinatario y número de operación de Yape
+ok 79 - HU-06: monto, fecha, destinatario y número de operación de Yape
+  ---
+  duration_ms: 2.20411
+  type: 'test'
+  ...
+# Subtest: HU-06: reconoce Plin y coma decimal
+ok 80 - HU-06: reconoce Plin y coma decimal
+  ---
+  duration_ms: 0.726581
+  type: 'test'
+  ...
+# Subtest: HU-06: total de boleta tiene prioridad sobre subtotal, IGV y vuelto
+ok 81 - HU-06: total de boleta tiene prioridad sobre subtotal, IGV y vuelto
+  ---
+  duration_ms: 0.376005
+  type: 'test'
+  ...
+# Subtest: HU-06: montos ambiguos requieren confirmación manual
+ok 82 - HU-06: montos ambiguos requieren confirmación manual
+  ---
+  duration_ms: 0.826271
+  type: 'test'
+  ...
+# Subtest: HU-06: no convierte número de operación en dinero
+ok 83 - HU-06: no convierte número de operación en dinero
+  ---
+  duration_ms: 0.273681
+  type: 'test'
+  ...
+# Subtest: Plan: Pro vencido pasa a Gratis
+ok 84 - Plan: Pro vencido pasa a Gratis
+  ---
+  duration_ms: 0.158288
+  type: 'test'
+  ...
+# Subtest: Plan: límite de espacio no elimina datos existentes
+ok 85 - Plan: límite de espacio no elimina datos existentes
+  ---
+  duration_ms: 4.150724
+  type: 'test'
+  ...
+# Subtest: Plan: cuenta eliminaciones del mes y permite mes nuevo
+ok 86 - Plan: cuenta eliminaciones del mes y permite mes nuevo
+  ---
+  duration_ms: 7.165532
+  type: 'test'
+  ...
+# Subtest: Plan: horario Perú no cambia el mes antes de medianoche local
+ok 87 - Plan: horario Perú no cambia el mes antes de medianoche local
+  ---
+  duration_ms: 0.359149
+  type: 'test'
+  ...
+# Subtest: Reporte: conserva saldo de apertura y excluye pendientes de efectivo
+ok 88 - Reporte: conserva saldo de apertura y excluye pendientes de efectivo
+  ---
+  duration_ms: 1.14531
+  type: 'test'
+  ...
+# Subtest: Búsqueda por texto y categoría sin depender de tildes
+ok 89 - Búsqueda por texto y categoría sin depender de tildes
+  ---
+  duration_ms: 0.35261
+  type: 'test'
+  ...
+# Subtest: Reporte: rechaza intervalo invertido
+ok 90 - Reporte: rechaza intervalo invertido
+  ---
+  duration_ms: 0.112369
+  type: 'test'
+  ...
+# Subtest: HU-06: reconoce fechas con mes en español
+ok 91 - HU-06: reconoce fechas con mes en español
+  ---
+  duration_ms: 0.154392
+  type: 'test'
+  ...
+# Subtest: dictado muestra texto provisional y final sin duplicar
+ok 92 - dictado muestra texto provisional y final sin duplicar
+  ---
+  duration_ms: 1.373052
+  type: 'test'
+  ...
+# Subtest: fin sin texto informa al usuario
+ok 93 - fin sin texto informa al usuario
+  ---
+  duration_ms: 0.190115
+  type: 'test'
+  ...
+# Subtest: error de idioma propone es-ES
+ok 94 - error de idioma propone es-ES
+  ---
+  duration_ms: 0.809425
+  type: 'test'
+  ...
+# Subtest: error de red informa sin falsificar texto
+ok 95 - error de red informa sin falsificar texto
+  ---
+  duration_ms: 0.189885
+  type: 'test'
+  ...
+# Subtest: cancelar al salir ignora eventos tardíos
+ok 96 - cancelar al salir ignora eventos tardíos
+  ---
+  duration_ms: 0.145558
+  type: 'test'
+  ...
+1..96
+# tests 96
+# suites 0
+# pass 96
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 271.955661

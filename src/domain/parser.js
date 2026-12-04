@@ -24,7 +24,7 @@ function numberWords(text) {
   return `${total + group} ${text.trimStart().slice(end).trimStart()}`
 }
 const rules = {
-  commerce: [ ['Fiados', /\b(fiad\w*|por cobrar|deud\w*)\b/], ['Mercadería', /\b(mercader\w*|compra\w*|stock|producto\w*|insumo\w*)\b/], ['Gastos operativos', /\b(luz|agua|alquiler\w*|transporte|movilidad|servicio\w*)\b/] ],
+  commerce: [ ['Fiados', /\b(fiad\w*|por cobrar|deud\w*)\b/], ['Mercadería', /\b(mercader\w*|compra\w*|stock|producto\w*|insumo\w*|bolsa\w*|galleta\w*|papas?|arroz|azucar|verdura\w*|fruta\w*|abarrote\w*)\b/], ['Gastos operativos', /\b(luz|agua|alquiler\w*|transporte|movilidad|servicio\w*)\b/] ],
   service: [ ['Jornales', /\b(jornal\w*|sueldo\w*|mano de obra|ayudante\w*|trabajador\w*)\b/], ['Movilidad', /\b(movilidad|pasaje\w*|taxi|combustible|flete|transporte|gasolina)\b/], ['Materiales', /\b(material\w*|cemento|cable\w*|cinta\w*|herramienta\w*|compra\w*|arena|ladrillo\w*|pintura)\b/] ],
   group: [ ['Alquileres', /\b(alquil\w*|local|cancha|silla\w*|equipo\w*)\b/], ['Pendientes', /\b(pendiente\w*|por cobrar|por pagar|fiad\w*)\b/], ['Compras', /\b(compra\w*|comida|bebida\w*|premio\w*|decoracion)\b/] ]
 }

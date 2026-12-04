@@ -18,7 +18,7 @@ export function useLedger(user){
   },[user,scope,refresh])
   const pending=Object.keys(ledger.pending).length
   useEffect(()=>{if(!ready||!user)return;const timer=setTimeout(sync,500);const interval=setInterval(sync,20000);window.addEventListener('online',sync);return()=>{clearTimeout(timer);clearInterval(interval);window.removeEventListener('online',sync)}},[ready,sync,pending,user])
-  const commit=async transform=>{if(!ready)throw new Error('El almacenamiento aún no está disponible.');await update(l=>applyState(l,transform(view(l)),Boolean(user),createId))}
+  const commit=async transform=>{if(!ready)throw new Error('El almacenamiento aún no está disponible.');await update(l=>applyState(l,transform(view(l),l),Boolean(user),createId))}
   const importGuest=async()=>{const guest=view(await loadLedger('guest'));await update(l=>{if(l.imported)return l;const state=view(l);const ids=new Set(state.spaces.map(s=>s.id));state.spaces.push(...guest.spaces.filter(s=>!ids.has(s.id)));applyState(l,state,true,createId);l.imported=true;return l})}
   const resolve=async(k,keep)=>{await update(l=>resolveConflict(l,k,keep,createId));await sync()}
   return {state:view(ledger),ready,error,commit,sync,syncing,syncError,lastSync,pending,conflicts:ledger.conflicts,rows:ledger.rows,imported:ledger.imported,importGuest,resolve}

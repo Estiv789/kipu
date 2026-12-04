@@ -1,6 +1,12 @@
 import React from 'react'
 const paths = {
-  logo: <><path d="M5 4v16M12 4v16M19 4v16M3 4h18"/><path d="M3 10h4m3 5h4m3-7h4m-4 9h4" strokeWidth="3"/></>,
+  logo: <><path d="M7 4v16M7 12l11-8M7 12l11 8" strokeWidth="2.6"/><circle cx="7" cy="12" r="1.3" fill="#FBBF24" stroke="none"/></>,
+  camera: <><rect x="3" y="6" width="18" height="15" rx="3"/><path d="m8 6 2-3h4l2 3"/><circle cx="12" cy="13" r="4"/></>,
+  chart: <path d="M4 3v17h17M8 15v-4m5 4V6m5 9V9"/>,
+  share: <><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3M9 14l6 3"/></>,
+  grid: <><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></>,
+  moon: <path d="M20 15A9 9 0 0 1 9 4 9 9 0 1 0 20 15Z"/>,
+  sun: <><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></>,
   plus: <path d="M12 5v14M5 12h14"/>, back: <path d="m15 18-6-6 6-6"/>, chevron: <path d="m9 18 6-6-6-6"/>, down: <path d="m6 9 6 6 6-6"/>,
   shop: <><path d="M3 9 5 4h14l2 5v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0V9ZM5 14v6h14v-6M10 20v-5h4v5"/></>,
   tool: <path d="M14 6a5 5 0 0 0-6 6L3 17a2.8 2.8 0 0 0 4 4l5-5a5 5 0 0 0 6-6l-3 3-4-4 3-3Z"/>,

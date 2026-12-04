@@ -3,8 +3,8 @@ import templates from '../data/templates.json'
 import { parseMoney } from '../domain/money.js'
 import Icon from './Icon.jsx'
 import Modal from './Modal.jsx'
-export default function CreateSpace({ onCreate, onClose }) {
-  const [templateId, setTemplateId] = useState('commerce')
+export default function CreateSpace({ onCreate, onClose, initialTemplate='commerce' }) {
+  const [templateId, setTemplateId] = useState(initialTemplate)
   const [name, setName] = useState('')
   const [amount, setAmount] = useState('')
   const [error, setError] = useState('')

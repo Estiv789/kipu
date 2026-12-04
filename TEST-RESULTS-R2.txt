@@ -1,0 +1,184 @@
+TAP version 13
+# Subtest: HU-01: tres plantillas y categorías exactas
+ok 1 - HU-01: tres plantillas y categorías exactas
+  ---
+  duration_ms: 1.623909
+  type: 'test'
+  ...
+# Subtest: HU-02: compra cemento
+ok 2 - HU-02: compra cemento
+  ---
+  duration_ms: 1.344337
+  type: 'test'
+  ...
+# Subtest: HU-02: cables y cinta
+ok 3 - HU-02: cables y cinta
+  ---
+  duration_ms: 0.405481
+  type: 'test'
+  ...
+# Subtest: HU-02: venta con signo
+ok 4 - HU-02: venta con signo
+  ---
+  duration_ms: 0.220082
+  type: 'test'
+  ...
+# Subtest: Reconoce ingresos por palabras
+ok 5 - Reconoce ingresos por palabras
+  ---
+  duration_ms: 0.243036
+  type: 'test'
+  ...
+# Subtest: Signo explícito y monto al final
+ok 6 - Signo explícito y monto al final
+  ---
+  duration_ms: 0.349187
+  type: 'test'
+  ...
+# Subtest: Montos en palabras del dictado
+ok 7 - Montos en palabras del dictado
+  ---
+  duration_ms: 11.035961
+  type: 'test'
+  ...
+# Subtest: Categorías dinámicas
+ok 8 - Categorías dinámicas
+  ---
+  duration_ms: 3.497964
+  type: 'test'
+  ...
+# Subtest: Fiados y deudas no modifican caja hasta cobrarse o pagarse
+ok 9 - Fiados y deudas no modifican caja hasta cobrarse o pagarse
+  ---
+  duration_ms: 0.433784
+  type: 'test'
+  ...
+# Subtest: HU-03: 750 + 100 = 850, saldo 150 y alerta
+ok 10 - HU-03: 750 + 100 = 850, saldo 150 y alerta
+  ---
+  duration_ms: 0.539814
+  type: 'test'
+  ...
+# Subtest: Umbrales exactos y exceso
+ok 11 - Umbrales exactos y exceso
+  ---
+  duration_ms: 0.259952
+  type: 'test'
+  ...
+# Subtest: Presupuesto fijo e ingresos cobrados
+ok 12 - Presupuesto fijo e ingresos cobrados
+  ---
+  duration_ms: 0.114523
+  type: 'test'
+  ...
+# Subtest: Inicio en cero
+ok 13 - Inicio en cero
+  ---
+  duration_ms: 0.09995
+  type: 'test'
+  ...
+# Subtest: Precisión de céntimos y formatos
+ok 14 - Precisión de céntimos y formatos
+  ---
+  duration_ms: 0.186271
+  type: 'test'
+  ...
+# Subtest: Entradas inválidas
+ok 15 - Entradas inválidas
+  ---
+  duration_ms: 0.434726
+  type: 'test'
+  ...
+# Subtest: Edición y eliminación recalculan sin acumulación
+ok 16 - Edición y eliminación recalculan sin acumulación
+  ---
+  duration_ms: 0.15306
+  type: 'test'
+  ...
+# Subtest: Persistencia, aislamiento y fallo de datos dañados
+ok 17 - Persistencia, aislamiento y fallo de datos dañados
+  ---
+  duration_ms: 0.854398
+  type: 'test'
+  ...
+# Subtest: Monto con moneda explícita y números de cantidad
+ok 18 - Monto con moneda explícita y números de cantidad
+  ---
+  duration_ms: 0.204438
+  type: 'test'
+  ...
+# Subtest: PWA: manifest e iconos PNG con dimensiones correctas
+ok 19 - PWA: manifest e iconos PNG con dimensiones correctas
+  ---
+  duration_ms: 1.110013
+  type: 'test'
+  ...
+# Subtest: PWA: precache, activación y respuesta offline simulada
+ok 20 - PWA: precache, activación y respuesta offline simulada
+  ---
+  duration_ms: 2.539028
+  type: 'test'
+  ...
+# Subtest: HU-05: migración local preserva saldo, identificadores y activo
+ok 21 - HU-05: migración local preserva saldo, identificadores y activo
+  ---
+  duration_ms: 1.927196
+  type: 'test'
+  ...
+# Subtest: HU-05: creación sin red produce una operación por registro
+ok 22 - HU-05: creación sin red produce una operación por registro
+  ---
+  duration_ms: 0.251319
+  type: 'test'
+  ...
+# Subtest: HU-05: confirmar sincronización no duplica movimientos
+ok 23 - HU-05: confirmar sincronización no duplica movimientos
+  ---
+  duration_ms: 0.468997
+  type: 'test'
+  ...
+# Subtest: HU-05: una edición durante una subida sigue en cola
+ok 24 - HU-05: una edición durante una subida sigue en cola
+  ---
+  duration_ms: 0.396337
+  type: 'test'
+  ...
+# Subtest: HU-05: eliminación genera tombstone, no reaparece por descarga
+ok 25 - HU-05: eliminación genera tombstone, no reaparece por descarga
+  ---
+  duration_ms: 0.191018
+  type: 'test'
+  ...
+# Subtest: HU-05: conflicto conserva cambios hasta elección explícita
+ok 26 - HU-05: conflicto conserva cambios hasta elección explícita
+  ---
+  duration_ms: 0.189315
+  type: 'test'
+  ...
+# Subtest: HU-05: reintento idempotente admite formato de fecha y bigint de PostgreSQL
+ok 27 - HU-05: reintento idempotente admite formato de fecha y bigint de PostgreSQL
+  ---
+  duration_ms: 0.26562
+  type: 'test'
+  ...
+# Subtest: HU-05: seleccionar espacio no crea otra operación
+ok 28 - HU-05: seleccionar espacio no crea otra operación
+  ---
+  duration_ms: 0.299282
+  type: 'test'
+  ...
+# Subtest: HU-04: resumen textual incluye saldo e importes pagados
+ok 29 - HU-04: resumen textual incluye saldo e importes pagados
+  ---
+  duration_ms: 1.538751
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 104.295014

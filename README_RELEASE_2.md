@@ -1,0 +1,27 @@
+# Kipu — Release 2 (candidato a validación)
+
+Actualización sobre la rama `feature/release-2` del proyecto original. No incluye `package.json`, `package-lock.json`, `.env.local`, `.git`, `dist` ni `node_modules`: conserva la instalación y las credenciales del equipo. Requiere `@supabase/supabase-js` ya instalado.
+
+## Instalación
+1. Detén Vite (`Ctrl+C`). Comprueba `git branch --show-current` y que estés en la carpeta que contiene `package.json`.
+2. Extrae este ZIP y copia `src`, `tests`, `index.html`, `README_RELEASE_2.md`, `TEST-RESULTS-R2.txt` y `supabase` sobre el proyecto existente. Acepta reemplazar archivos coincidentes. No reemplaces la carpeta completa del repositorio.
+3. En `.env.local` usa las variables `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` con los valores públicos reales de Supabase; nunca la contraseña ni una clave secret o service_role. Ejecuta `git check-ignore .env.local`.
+4. Ejecuta `npm test`, `npm run build`, `npm run dev`. El archivo SQL de `supabase/` es una copia de referencia de la migración que ya ejecutaste: no la vuelvas a ejecutar si existen las tablas.
+
+## Auth
+En Supabase Authentication, habilita el proveedor Email y confirma las URL autorizadas en URL Configuration. Para desarrollo incluye `http://localhost:5173` y `http://localhost:5173/`. Para producción, Site URL `https://kipu-five.vercel.app` y la URL de redirección correspondiente. Autoriza también la URL exacta de la futura preview de Vercel si se prueba allí. No desactives RLS ni la confirmación por correo para solucionar errores. No compartas contraseñas. Para Vercel configura las dos variables VITE en el entorno Preview antes de desplegar la rama, y en Production antes de integrar a main.
+
+## Comportamiento
+- Se conservan las funcionalidades del Release 1. La primera visita sin sesión migra el almacenamiento local original a IndexedDB (sin borrar el original). Los datos son independientes por origen del navegador. Una cuenta nueva puede importar los espacios locales desde Mi cuenta, con confirmación explícita; se evita importar dos veces a esa cuenta. El invitado y cada cuenta tienen almacenes independientes.
+- Los cambios se escriben en una transacción local antes de notificar éxito. Una cola de operaciones con identificadores estables, revisión de servidor y borrado lógico sincroniza cuando hay conexión y mientras la app está abierta; el intento se repite cada 20 segundos, al cambiar el número de pendientes y al recuperar conexión. Los conflictos requieren que el usuario elija qué versión conservar. No hay sincronización en segundo plano con la app cerrada; al reabrir y autenticarse se reanuda. Si la sesión caducó sin conexión, el acceso a la cuenta puede requerir volver a conectarse. Los datos locales no están cifrados por la aplicación; no utilices dispositivos compartidos para información sensible.
+- Compartir balance genera PNG local y texto para WhatsApp; el navegador puede permitir compartir directamente el archivo o descargarlo para adjuntarlo. Un usuario autenticado puede crear y revocar un enlace público con token aleatorio. La consulta pública usa RPC, no expone las tablas directamente, incluye las descripciones de los movimientos y actualiza cada 15 segundos con internet. Cualquier persona con el enlace puede ver ese espacio hasta revocación o vencimiento. Los enlaces creados desde localhost solo sirven en esa computadora; probar desde preview HTTPS para compartir con otros dispositivos. No hay reportes PDF ni OCR ni suscripciones en esta versión.
+
+## Pruebas de aceptación pendientes (usar datos ficticios)
+- Abrir versión actualizada en el mismo origen y verificar que los espacios previos aparecen sin duplicarse.
+- Registrar y confirmar correo, iniciar sesión; importar espacios locales si corresponde. Crear espacio con S/ 1000 y registrar S/ 100, 200, 300 en modo avión. Cerrar/reabrir la PWA instalada, comprobar saldo S/ 400, reconectar y confirmar tres movimientos en Supabase. Repetir sincronización y verificar que no se duplican. La prueba offline debe hacerse con build/preview o HTTPS, no solo con servidor Vite.
+- Abrir una segunda sesión de la misma cuenta y verificar los datos. Editar simultáneamente un movimiento desde ambos dispositivos; comprobar resolución explícita del conflicto. Registrar otra cuenta y verificar que no puede consultar los datos privados de la primera. Verificar que el visitante anónimo no puede leer las tablas directamente ni modificar registros.
+- Generar PNG y enviarlo por WhatsApp; crear enlace de seguimiento, abrir en incógnito sin iniciar sesión, registrar un nuevo gasto y verificar actualización tras la sincronización y el intervalo de consulta. Revocar enlace y comprobar que deja de mostrar los datos. Medir apertura real desde Android y el navegador de WhatsApp; objetivo del laboratorio <2 s, no medido aún.
+- Antes de integrar a main, verificar `npm audit`, `npm test`, `npm run build`, pruebas RLS, sesiones, PWA y pruebas de dos dispositivos. Mantén la etiqueta v1.0.0 intacta.
+
+## Verificación disponible
+29 pruebas de dominio y simulación superadas en Node 22 (20 del Release 1 y 9 nuevas); 29 archivos JS/JSX analizados con TypeScript sin errores de sintaxis ni de importaciones locales. No se pudo instalar dependencias de npm ni realizar compilación React/Vite real en el entorno de preparación. Tampoco se conectó al proyecto remoto: IndexedDB real, autenticación, políticas RLS, acceso público, conflictos y sincronización necesitan las pruebas de integración anteriores antes de declarar Release 2 estable.

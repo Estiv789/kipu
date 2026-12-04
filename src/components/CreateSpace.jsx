@@ -8,12 +8,13 @@ export default function CreateSpace({ onCreate, onClose }) {
   const [name, setName] = useState('')
   const [amount, setAmount] = useState('')
   const [error, setError] = useState('')
-  function submit(event) {
-    event.preventDefault()
+  const [saving,setSaving]=useState(false)
+  async function submit(event) {
+    event.preventDefault(); if(saving)return;setSaving(true)
     try {
       if (!name.trim()) throw new Error('Escribe un nombre para tu espacio.')
-      onCreate({ name: name.trim(), templateId, initialCents: parseMoney(amount.trim() || '0', true) })
-    } catch (e) { setError(e.message) }
+      await onCreate({ name: name.trim(), templateId, initialCents: parseMoney(amount.trim() || '0', true) })
+    } catch (e) { setError(e.message) } finally {setSaving(false)}
   }
   return <Modal title="Crear espacio" onClose={onClose}>
     <form onSubmit={submit} className="space-y-4">
@@ -24,7 +25,7 @@ export default function CreateSpace({ onCreate, onClose }) {
       <label className="block"><span className="field-label">Nombre del espacio</span><input className="field" value={name} onChange={e => setName(e.target.value)} maxLength={60} placeholder="Ej. Mi tienda, obra de Juan" required/></label>
       <label className="block"><span className="field-label">Monto inicial / presupuesto</span><div className="money-field"><span>S/</span><input inputMode="decimal" value={amount} onChange={e => setAmount(e.target.value)} placeholder="0.00" maxLength={16}/></div><span className="field-help">Dinero con el que empiezas. Puedes comenzar en cero.</span></label>
       {error && <p role="alert" className="error-text">{error}</p>}
-      <button className="primary w-full" type="submit"><Icon name="plus"/> Crear espacio</button>
+      <button className="primary w-full" type="submit" disabled={saving}><Icon name="plus"/> Crear espacio</button>
     </form>
   </Modal>
 }
